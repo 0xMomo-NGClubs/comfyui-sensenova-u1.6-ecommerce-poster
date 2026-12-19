@@ -1,0 +1,2208 @@
+{
+  "id": "9c381ad6-cfaa-5077-9cfa-e5377bd78e3b",
+  "revision": 3,
+  "last_node_id": 91,
+  "last_link_id": 51,
+  "nodes": [
+    {
+      "id": 21,
+      "type": "LoadImage",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            27
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "SN26_Fenoriv.png",
+        "image"
+      ],
+      "pos": [
+        22,
+        388
+      ],
+      "size": [
+        370,
+        418
+      ],
+      "title": "图 1    自己的商品   ·   A / B 共用",
+      "order": 0,
+      "color": "#285043",
+      "bgcolor": "#1c3532"
+    },
+    {
+      "id": 22,
+      "type": "ImageScaleToTotalPixels",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ImageScaleToTotalPixels"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            16,
+            31
+          ]
+        }
+      ],
+      "widgets_values": [
+        "lanczos",
+        0.36,
+        32
+      ],
+      "pos": [
+        22,
+        883
+      ],
+      "size": [
+        370,
+        140
+      ],
+      "title": "商品参考   ·   MP",
+      "order": 1,
+      "color": "#285043",
+      "bgcolor": "#1c3532"
+    },
+    {
+      "id": 23,
+      "type": "LoadImage",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            28
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "SN3_Cappiello_Art.png",
+        "image"
+      ],
+      "pos": [
+        420,
+        388
+      ],
+      "size": [
+        375,
+        418
+      ],
+      "title": "图 2    其他品牌海报   ·   仅 B 使用",
+      "order": 2,
+      "color": "#623338",
+      "bgcolor": "#382529"
+    },
+    {
+      "id": 24,
+      "type": "ImageScaleToTotalPixels",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ImageScaleToTotalPixels"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "widgets_values": [
+        "lanczos",
+        0.18,
+        32
+      ],
+      "pos": [
+        420,
+        883
+      ],
+      "size": [
+        375,
+        140
+      ],
+      "title": "海报参考   ·   MP",
+      "order": 3,
+      "color": "#623338",
+      "bgcolor": "#382529"
+    },
+    {
+      "id": 10,
+      "type": "PrimitiveStringMultiline",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "widgets_values": [
+        "图1是唯一商品。保持宽方圆角厚底玻璃瓶、侧面竖棱、淡琥珀液体、金色短颈、酒红色球盖及瓶身字标“FENORIV”。"
+      ],
+      "pos": [
+        22,
+        1185
+      ],
+      "size": [
+        370,
+        154
+      ],
+      "title": "共用   ·   商品特征与品牌拼写",
+      "order": 4,
+      "color": "#34415a",
+      "bgcolor": "#222a39"
+    },
+    {
+      "id": 11,
+      "type": "PrimitiveStringMultiline",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            49
+          ]
+        }
+      ],
+      "widgets_values": [
+        "香水杂志广告。米白手工纸墙面，下午的窗光投下几道细长的枝条影子。单瓶完整正立在画面右下浅米色亚麻布上，左下角有两颗自然开裂的紫色无花果。左上大号深酒红色宋体标题，下一行小字。"
+      ],
+      "pos": [
+        420,
+        1185
+      ],
+      "size": [
+        375,
+        154
+      ],
+      "title": "A   ·   自由描述场景、布光、版式",
+      "order": 5,
+      "color": "#285043",
+      "bgcolor": "#1c3532"
+    },
+    {
+      "id": 12,
+      "type": "PrimitiveStringMultiline",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            23
+          ]
+        }
+      ],
+      "widgets_values": [
+        "标题“香气漫游”，小字“琥珀木质香水”。"
+      ],
+      "pos": [
+        22,
+        1410
+      ],
+      "size": [
+        370,
+        178
+      ],
+      "title": "共用   ·   标题与文案",
+      "order": 6,
+      "color": "#34415a",
+      "bgcolor": "#222a39"
+    },
+    {
+      "id": 16,
+      "type": "StringFormat",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "StringFormat"
+      },
+      "inputs": [
+        {
+          "name": "values.a",
+          "type": "*",
+          "link": 21
+        },
+        {
+          "name": "values.b",
+          "type": "*",
+          "link": 22
+        },
+        {
+          "name": "values.c",
+          "type": "*",
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            25,
+            51
+          ]
+        }
+      ],
+      "widgets_values": [
+        "{a}\n{b}\n仅新增以下文案：{c}"
+      ],
+      "pos": [
+        882,
+        1230
+      ],
+      "size": [
+        411,
+        171
+      ],
+      "title": "合并商品特征、创意、文案",
+      "order": 7,
+      "color": "#34415a",
+      "bgcolor": "#222a39"
+    },
+    {
+      "id": 1,
+      "type": "MarkdownNote",
+      "pos": [
+        420,
+        92
+      ],
+      "size": [
+        375,
+        143
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "title": "FENORIV   /   双模式工作流",
+      "widgets_values": [
+        "**A**　只用商品图和 A 提示词。\n\n**B**　上传图 2，并填写 B 的参考要求。\n\n#10 商品特征、#12 文案与画幅为两种模式共用。"
+      ],
+      "color": "#34415a",
+      "bgcolor": "#222a39"
+    },
+    {
+      "id": 30,
+      "type": "CheckpointLoaderSimple",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple",
+        "models": [
+          {
+            "name": "sensenova_u1.6_8b_mot_int8_convrot.safetensors",
+            "directory": "checkpoints",
+            "url": "https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            19
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            24,
+            26,
+            35
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            46
+          ]
+        }
+      ],
+      "widgets_values": [
+        "sensenova_u1.6_8b_mot_int8_convrot.safetensors"
+      ],
+      "pos": [
+        882,
+        95
+      ],
+      "size": [
+        411,
+        100
+      ],
+      "title": "U1.6    8B MoT   ·   INT8 ConvRot",
+      "order": 9,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 31,
+      "type": "SenseNovaSamplingOptions",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SenseNovaSamplingOptions"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1,
+            20
+          ]
+        }
+      ],
+      "widgets_values": [
+        3.0
+      ],
+      "pos": [
+        882,
+        265
+      ],
+      "size": [
+        411,
+        75
+      ],
+      "title": "流匹配偏移   ·   Shift",
+      "order": 10,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 32,
+      "type": "LoraLoaderModelOnly",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "models": [
+          {
+            "name": "sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors",
+            "directory": "loras",
+            "url": "https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors"
+          }
+        ]
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "widgets_values": [
+        "sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors",
+        1.0
+      ],
+      "pos": [
+        882,
+        410
+      ],
+      "size": [
+        411,
+        95
+      ],
+      "title": "Turbo   ·   8 步适配器",
+      "order": 11,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 36,
+      "type": "ResolutionSelector",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ResolutionSelector"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            36
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            37
+          ]
+        }
+      ],
+      "widgets_values": [
+        "3:4 (Portrait Standard)",
+        4.0,
+        32
+      ],
+      "pos": [
+        882,
+        575
+      ],
+      "size": [
+        411,
+        145
+      ],
+      "title": "共同画幅   ·   默认 3:4 / 4 MP",
+      "order": 12,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 57,
+      "type": "EmptyHiDreamO1LatentImage",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "EmptyHiDreamO1LatentImage"
+      },
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "link": 36,
+          "widget": {
+            "name": "width"
+          }
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": 37,
+          "widget": {
+            "name": "height"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            41
+          ]
+        }
+      ],
+      "widgets_values": [
+        1760,
+        2368,
+        1
+      ],
+      "pos": [
+        882,
+        790
+      ],
+      "size": [
+        411,
+        100
+      ],
+      "title": "初始化画布   ·   单张",
+      "order": 13,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 20,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        22,
+        95
+      ],
+      "size": [
+        370,
+        96
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            11,
+            13,
+            48
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "title": "模式 B   ·   关 = A 单图   /   开 = B 双图",
+      "widgets_values": [
+        false
+      ],
+      "color": "#694b31",
+      "bgcolor": "#3a3028"
+    },
+    {
+      "id": 33,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        882,
+        1470
+      ],
+      "size": [
+        411,
+        83
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            3,
+            6,
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "title": "开启 Turbo 8 步   /   关闭 50 步",
+      "widgets_values": [
+        true
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 35,
+      "type": "PrimitiveInt",
+      "pos": [
+        1376,
+        1450
+      ],
+      "size": [
+        364,
+        98
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            42
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "title": "固定种子   ·   比较时保持一致",
+      "widgets_values": [
+        42,
+        "fixed"
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 50,
+      "type": "CLIPTextEncode",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 24
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 25,
+          "widget": {
+            "name": "text"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            14,
+            29
+          ]
+        }
+      ],
+      "widgets_values": [
+        ""
+      ],
+      "pos": [
+        1376,
+        95
+      ],
+      "size": [
+        364,
+        120
+      ],
+      "title": "正向编码   ·   自动接收文案",
+      "order": 17,
+      "color": "#323751",
+      "bgcolor": "#272b42"
+    },
+    {
+      "id": 51,
+      "type": "CLIPTextEncode",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 26
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            15,
+            30
+          ]
+        }
+      ],
+      "widgets_values": [
+        ""
+      ],
+      "pos": [
+        1376,
+        284
+      ],
+      "size": [
+        364,
+        112
+      ],
+      "title": "负向编码   ·   默认留空",
+      "order": 18,
+      "color": "#323751",
+      "bgcolor": "#272b42"
+    },
+    {
+      "id": 52,
+      "type": "HiDreamO1ReferenceImages",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "HiDreamO1ReferenceImages"
+      },
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 29
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 30
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "link": 31
+        },
+        {
+          "name": "images.image_2",
+          "type": "IMAGE",
+          "link": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            10
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            12
+          ]
+        }
+      ],
+      "widgets_values": [],
+      "pos": [
+        1376,
+        652
+      ],
+      "size": [
+        364,
+        135
+      ],
+      "title": "B    顺序注入商品和海报",
+      "order": 19,
+      "color": "#623338",
+      "bgcolor": "#382529"
+    },
+    {
+      "id": 53,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1376,
+        855
+      ],
+      "size": [
+        364,
+        110
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "CONDITIONING",
+          "link": 17
+        },
+        {
+          "name": "on_true",
+          "type": "CONDITIONING",
+          "link": 10
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 11,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "CONDITIONING",
+          "links": [
+            33
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "正向条件   ·   随模式切换",
+      "widgets_values": [
+        false
+      ],
+      "color": "#323751",
+      "bgcolor": "#272b42"
+    },
+    {
+      "id": 54,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1376,
+        1034
+      ],
+      "size": [
+        364,
+        110
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "CONDITIONING",
+          "link": 18
+        },
+        {
+          "name": "on_true",
+          "type": "CONDITIONING",
+          "link": 12
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 13,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "CONDITIONING",
+          "links": [
+            34
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "负向条件   ·   随模式切换",
+      "widgets_values": [
+        false
+      ],
+      "color": "#323751",
+      "bgcolor": "#272b42"
+    },
+    {
+      "id": 80,
+      "type": "SenseNovaConditioning",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SenseNovaConditioning"
+      },
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 33
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 34
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 35
+        }
+      ],
+      "outputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "links": [
+            39
+          ]
+        },
+        {
+          "name": "generated_text",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            40
+          ]
+        },
+        {
+          "name": "image_requested",
+          "type": "BOOLEAN",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "image",
+        1024
+      ],
+      "pos": [
+        1376,
+        1218
+      ],
+      "size": [
+        364,
+        158
+      ],
+      "title": "SenseNova    /    Image",
+      "order": 22,
+      "color": "#323751",
+      "bgcolor": "#272b42"
+    },
+    {
+      "id": 37,
+      "type": "PrimitiveInt",
+      "pos": [
+        1820,
+        92
+      ],
+      "size": [
+        197,
+        88
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "title": "标准步数",
+      "widgets_values": [
+        50,
+        "fixed"
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 38,
+      "type": "PrimitiveInt",
+      "pos": [
+        2035,
+        92
+      ],
+      "size": [
+        197,
+        88
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "title": "快速步数",
+      "widgets_values": [
+        8,
+        "fixed"
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 39,
+      "type": "PrimitiveFloat",
+      "pos": [
+        1820,
+        260
+      ],
+      "size": [
+        197,
+        88
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "title": "标准 CFG",
+      "widgets_values": [
+        4
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 40,
+      "type": "PrimitiveFloat",
+      "pos": [
+        2035,
+        260
+      ],
+      "size": [
+        197,
+        88
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "title": "快速 CFG",
+      "widgets_values": [
+        1
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 41,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1825,
+        415
+      ],
+      "size": [
+        412,
+        90
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "name": "on_true",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 3,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "MODEL",
+          "links": [
+            38
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "模型   ·   跟随 Turbo",
+      "widgets_values": [
+        false
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 42,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1825,
+        590
+      ],
+      "size": [
+        412,
+        90
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "INT",
+          "link": 4
+        },
+        {
+          "name": "on_true",
+          "type": "INT",
+          "link": 5
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 6,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "INT",
+          "links": [
+            43
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "步数   ·   跟随 Turbo",
+      "widgets_values": [
+        false
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 43,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1825,
+        765
+      ],
+      "size": [
+        412,
+        90
+      ],
+      "flags": {},
+      "order": 29,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "FLOAT",
+          "link": 7
+        },
+        {
+          "name": "on_true",
+          "type": "FLOAT",
+          "link": 8
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 9,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "FLOAT",
+          "links": [
+            44
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "CFG   ·   跟随 Turbo",
+      "widgets_values": [
+        false
+      ],
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 55,
+      "type": "HiDreamO1ReferenceImages",
+      "pos": [
+        1376,
+        468
+      ],
+      "size": [
+        364,
+        116
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 14
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 15
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "link": 16
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            17
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "HiDreamO1ReferenceImages"
+      },
+      "title": "A    仅注入商品",
+      "color": "#285043",
+      "bgcolor": "#1c3532"
+    },
+    {
+      "id": 81,
+      "type": "KSampler",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 38
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 39
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 40
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 41
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": 42,
+          "widget": {
+            "name": "seed"
+          }
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "link": 43,
+          "widget": {
+            "name": "steps"
+          }
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "link": 44,
+          "widget": {
+            "name": "cfg"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            45
+          ]
+        }
+      ],
+      "widgets_values": [
+        42,
+        "fixed",
+        8,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "pos": [
+        1825,
+        1017
+      ],
+      "size": [
+        412,
+        288
+      ],
+      "title": "KSampler   ·   Euler / simple",
+      "order": 31,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 82,
+      "type": "VAEDecode",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 45
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 46
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            47
+          ]
+        }
+      ],
+      "widgets_values": [],
+      "pos": [
+        1825,
+        1382
+      ],
+      "size": [
+        412,
+        65
+      ],
+      "title": "解码   ·   原始分辨率",
+      "order": 32,
+      "color": "#55402b",
+      "bgcolor": "#3d3025"
+    },
+    {
+      "id": 91,
+      "type": "SaveImage",
+      "flags": {},
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 47
+        }
+      ],
+      "outputs": [],
+      "widgets_values": [
+        "FENORIV_v3/Poster"
+      ],
+      "pos": [
+        2325,
+        95
+      ],
+      "size": [
+        560,
+        940
+      ],
+      "title": "原始输出   /   FENORIV_v3 / Poster",
+      "order": 33,
+      "color": "#26453e",
+      "bgcolor": "#1c3230"
+    },
+    {
+      "id": 4,
+      "type": "MarkdownNote",
+      "pos": [
+        2325,
+        1397
+      ],
+      "size": [
+        560,
+        205
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "title": "检查成图",
+      "widgets_values": [
+        "**先看字标、轮廓和文案，再看构图与质感。**\n\nA 模式忽略图 2，请保留有效的默认文件供导入检查。\n\n默认图 2 为 Leonetto Cappiello 的 1921 年香水海报。更换商品时请一并修改共用提示词。"
+      ],
+      "color": "#285043",
+      "bgcolor": "#1c3532"
+    },
+    {
+      "id": 13,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        420,
+        1410
+      ],
+      "size": [
+        375,
+        178
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            50
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "title": "B   ·   要学什么、保留什么、舍弃什么",
+      "widgets_values": [
+        "参考图2的商品位置、构图、光影和环境关系，重新设计场景与道具。忽略图2中的商品外形、标志和文字。保留图1的酒红与琥珀配色。中文宋体标题与小字排在留白处。"
+      ],
+      "color": "#623338",
+      "bgcolor": "#382529"
+    },
+    {
+      "id": 14,
+      "type": "ComfySwitchNode",
+      "pos": [
+        882,
+        1055
+      ],
+      "size": [
+        411,
+        102
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "STRING",
+          "link": 49
+        },
+        {
+          "name": "on_true",
+          "type": "STRING",
+          "link": 50
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 48,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "STRING",
+          "links": [
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "按模式选择 A / B 提示词",
+      "widgets_values": [
+        false
+      ],
+      "color": "#34415a",
+      "bgcolor": "#222a39"
+    },
+    {
+      "id": 17,
+      "type": "PreviewAny",
+      "pos": [
+        2325,
+        1108
+      ],
+      "size": [
+        560,
+        218
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 51
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "title": "本次实际提示词",
+      "widgets_values": [],
+      "color": "#34415a",
+      "bgcolor": "#222a39"
+    }
+  ],
+  "links": [
+    [
+      1,
+      31,
+      0,
+      41,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      32,
+      0,
+      41,
+      1,
+      "MODEL"
+    ],
+    [
+      3,
+      33,
+      0,
+      41,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      4,
+      37,
+      0,
+      42,
+      0,
+      "INT"
+    ],
+    [
+      5,
+      38,
+      0,
+      42,
+      1,
+      "INT"
+    ],
+    [
+      6,
+      33,
+      0,
+      42,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      7,
+      39,
+      0,
+      43,
+      0,
+      "FLOAT"
+    ],
+    [
+      8,
+      40,
+      0,
+      43,
+      1,
+      "FLOAT"
+    ],
+    [
+      9,
+      33,
+      0,
+      43,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      10,
+      52,
+      0,
+      53,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      20,
+      0,
+      53,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      12,
+      52,
+      1,
+      54,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      13,
+      20,
+      0,
+      54,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      14,
+      50,
+      0,
+      55,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      15,
+      51,
+      0,
+      55,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      16,
+      22,
+      0,
+      55,
+      2,
+      "IMAGE"
+    ],
+    [
+      17,
+      55,
+      0,
+      53,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      18,
+      55,
+      1,
+      54,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      19,
+      30,
+      0,
+      31,
+      0,
+      "MODEL"
+    ],
+    [
+      20,
+      31,
+      0,
+      32,
+      0,
+      "MODEL"
+    ],
+    [
+      21,
+      10,
+      0,
+      16,
+      0,
+      "STRING"
+    ],
+    [
+      22,
+      14,
+      0,
+      16,
+      1,
+      "STRING"
+    ],
+    [
+      23,
+      12,
+      0,
+      16,
+      2,
+      "STRING"
+    ],
+    [
+      24,
+      30,
+      1,
+      50,
+      0,
+      "CLIP"
+    ],
+    [
+      25,
+      16,
+      0,
+      50,
+      1,
+      "STRING"
+    ],
+    [
+      26,
+      30,
+      1,
+      51,
+      0,
+      "CLIP"
+    ],
+    [
+      27,
+      21,
+      0,
+      22,
+      0,
+      "IMAGE"
+    ],
+    [
+      28,
+      23,
+      0,
+      24,
+      0,
+      "IMAGE"
+    ],
+    [
+      29,
+      50,
+      0,
+      52,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      30,
+      51,
+      0,
+      52,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      31,
+      22,
+      0,
+      52,
+      2,
+      "IMAGE"
+    ],
+    [
+      32,
+      24,
+      0,
+      52,
+      3,
+      "IMAGE"
+    ],
+    [
+      33,
+      53,
+      0,
+      80,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      34,
+      54,
+      0,
+      80,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      35,
+      30,
+      1,
+      80,
+      2,
+      "CLIP"
+    ],
+    [
+      36,
+      36,
+      0,
+      57,
+      0,
+      "INT"
+    ],
+    [
+      37,
+      36,
+      1,
+      57,
+      1,
+      "INT"
+    ],
+    [
+      38,
+      41,
+      0,
+      81,
+      0,
+      "MODEL"
+    ],
+    [
+      39,
+      80,
+      0,
+      81,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      40,
+      80,
+      2,
+      81,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      41,
+      57,
+      0,
+      81,
+      3,
+      "LATENT"
+    ],
+    [
+      42,
+      35,
+      0,
+      81,
+      4,
+      "INT"
+    ],
+    [
+      43,
+      42,
+      0,
+      81,
+      5,
+      "INT"
+    ],
+    [
+      44,
+      43,
+      0,
+      81,
+      6,
+      "FLOAT"
+    ],
+    [
+      45,
+      81,
+      0,
+      82,
+      0,
+      "LATENT"
+    ],
+    [
+      46,
+      30,
+      2,
+      82,
+      1,
+      "VAE"
+    ],
+    [
+      47,
+      82,
+      0,
+      91,
+      0,
+      "IMAGE"
+    ],
+    [
+      48,
+      20,
+      0,
+      14,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      49,
+      11,
+      0,
+      14,
+      0,
+      "STRING"
+    ],
+    [
+      50,
+      13,
+      0,
+      14,
+      1,
+      "STRING"
+    ],
+    [
+      51,
+      16,
+      0,
+      17,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "01   切换模式    /    A  自由设计      B  参考海报",
+      "bounding": [
+        0,
+        0,
+        820,
+        260
+      ],
+      "color": "#99805a",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "02   素材    /    商品必填，海报按需替换",
+      "bounding": [
+        0,
+        293,
+        820,
+        765
+      ],
+      "color": "#4c8677",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "03   创意与文案    /    BRIEF",
+      "bounding": [
+        0,
+        1090,
+        820,
+        545
+      ],
+      "color": "#56718c",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "04   模型与画幅    /    U1.6",
+      "bounding": [
+        860,
+        0,
+        455,
+        920
+      ],
+      "color": "#977147",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "05   模式联动    /    PROMPT",
+      "bounding": [
+        860,
+        956,
+        455,
+        679
+      ],
+      "color": "#59738e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "06   条件路由    /    REFERENCE",
+      "bounding": [
+        1355,
+        0,
+        406,
+        1635
+      ],
+      "color": "#816197",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "07   采样    /    SAMPLING",
+      "bounding": [
+        1800,
+        0,
+        462,
+        1635
+      ],
+      "color": "#98634b",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "08   成图    /    OUTPUT",
+      "bounding": [
+        2300,
+        0,
+        610,
+        1635
+      ],
+      "color": "#4c8677",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.52,
+      "offset": [
+        175,
+        142
+      ]
+    }
+  },
+  "version": 0.4
+}
